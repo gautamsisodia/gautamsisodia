@@ -64,9 +64,7 @@
   <a href="https://github.com/gautamsisodia"><img src="https://img.shields.io/badge/GitHub-gautamsisodia-black?style=for-the-badge&logo=github"></a>
   </a>
 </p>
-<p align="center">
-  <img src="assets/banner.png" alt="Gautam Sisodia Banner" width="100%">
-</p>
+
 
 ---
 

@@ -10,7 +10,7 @@
 ---
 
 ## 🧠 About Me
-- 🎓 Second-year Computer Science student at **ARSD College, Delhi University**
+- 🎓 Third-year Computer Science student at **ARSD College, Delhi University**
 - 💡 Skilled in **C++, Python, JavaScript, HTML, CSS, SQL**
 - 🤖 Interested in **AI, Data Analytics, and Software Engineering**
 - 🌐 Building projects that combine creativity and technology
